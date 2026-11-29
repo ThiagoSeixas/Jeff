@@ -1,0 +1,7 @@
+[
+  { "activityId": "ACT-001", "quantity": "240", "unit": "m²" },
+  { "activityId": "ACT-002", "quantity": "1", "unit": "etapa" },
+  { "activityId": "ACT-003", "quantity": "18", "unit": "m³" },
+  { "activityId": "ACT-004", "quantity": "12", "unit": "m³" },
+  { "activityId": "ACT-007", "quantity": "1", "unit": "pavimento" }
+]

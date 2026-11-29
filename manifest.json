@@ -1,0 +1,9 @@
+{
+  "name": "Obra — Lista de Materiais",
+  "short_name": "Obra",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f1",
+  "theme_color": "#18392b",
+  "icons": []
+}

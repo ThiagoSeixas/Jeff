@@ -1,0 +1,18 @@
+[
+  { "id": "ACT-001", "name": "Limpeza e terraplenagem", "unit": "m²", "emoji": "🚜" },
+  { "id": "ACT-002", "name": "Marcação e locação", "unit": "etapa", "emoji": "📐" },
+  { "id": "ACT-003", "name": "Escavação das fundações", "unit": "m³", "emoji": "⛏️" },
+  { "id": "ACT-004", "name": "Execução de fundações", "unit": "m³", "emoji": "🏗️" },
+  { "id": "ACT-005", "name": "Impermeabilização da base", "unit": "m²", "emoji": "💧" },
+  { "id": "ACT-006", "name": "Alvenaria de vedação", "unit": "m²", "emoji": "🧱" },
+  { "id": "ACT-007", "name": "Levantar estrutura", "unit": "pavimento", "emoji": "🏢" },
+  { "id": "ACT-008", "name": "Concretagem da laje", "unit": "m³", "emoji": "🔩" },
+  { "id": "ACT-009", "name": "Cobertura e telhado", "unit": "m²", "emoji": "🏠" },
+  { "id": "ACT-010", "name": "Instalação elétrica", "unit": "ambiente", "emoji": "💡" },
+  { "id": "ACT-011", "name": "Instalação hidráulica", "unit": "ambiente", "emoji": "🚰" },
+  { "id": "ACT-012", "name": "Revestimento de paredes", "unit": "m²", "emoji": "🎨" },
+  { "id": "ACT-013", "name": "Aplicação de piso", "unit": "m²", "emoji": "◽" },
+  { "id": "ACT-014", "name": "Instalação de esquadrias", "unit": "un", "emoji": "🚪" },
+  { "id": "ACT-015", "name": "Acabamento e pintura", "unit": "m²", "emoji": "🖌️" },
+  { "id": "ACT-016", "name": "Limpeza final da obra", "unit": "etapa", "emoji": "✨" }
+]

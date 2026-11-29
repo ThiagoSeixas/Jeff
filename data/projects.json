@@ -1,0 +1,25 @@
+[
+  {
+    "id": "PROJ-001",
+    "name": "Residência Jardim Sul",
+    "date": "2026-11-29",
+    "activities": [
+      { "activityId": "ACT-001", "quantity": "240", "unit": "m²" },
+      { "activityId": "ACT-002", "quantity": "1", "unit": "etapa" },
+      { "activityId": "ACT-003", "quantity": "18", "unit": "m³" },
+      { "activityId": "ACT-004", "quantity": "12", "unit": "m³" },
+      { "activityId": "ACT-007", "quantity": "1", "unit": "pavimento" }
+    ]
+  },
+  {
+    "id": "PROJ-002",
+    "name": "Edifício Comercial Centro",
+    "date": "2026-12-01",
+    "activities": [
+      { "activityId": "ACT-003", "quantity": "80", "unit": "m³" },
+      { "activityId": "ACT-004", "quantity": "45", "unit": "m³" },
+      { "activityId": "ACT-007", "quantity": "4", "unit": "pavimento" },
+      { "activityId": "ACT-009", "quantity": "620", "unit": "m²" }
+    ]
+  }
+]
